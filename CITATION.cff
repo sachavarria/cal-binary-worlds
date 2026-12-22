@@ -1,0 +1,12 @@
+cff-version: 1.2.0
+message: "Please cite SA Chavarría when using this protocol or software."
+title: "CAL: Cross-question accessibility in independent binary worlds"
+type: software
+version: "1.0.0-draft"
+authors:
+  - family-names: "Chavarría"
+    given-names: "SA"
+keywords:
+  - computational accessibility
+  - language models
+  - experimental design
